@@ -10,6 +10,6 @@ La vente d’oublies et de gaufres dans la rue remonte au Moyen Âge ; celle des
 
 En **Belgique** comme dans le nord de la France, les baraques à frites ont tendance à disparaître au XXIe siècle mais la tradition des beignets subsiste dans les ducasses, kermesses et autres foires.
 
-En **Chine**, la tradition est importante et reste présente dans l'ensemble du pays, où elle est appelée jiētóu xiǎochī (街头小吃), littéralement, « collation du coin de la rue ». Des chariots ambulants qui proposent des baozi (包子) ou des jianbingguozi (煎饼果子) avant l'aube, aux vendeurs offrant tard dans la soirée des patates douces au four ou des fruits prédécoupés comme de l'ananas, de la pastèque, prêts à être dégustés, en passant par les nombreux vendeurs de tofu puant, des œufs durs cuits dans du thé, des ananas grillés.
+En **Chine**, la tradition est importante et reste présente dans l'ensemble du pays, où elle est appelée *jiētóu xiǎochī* (街头小吃), littéralement, « collation du coin de la rue ». Des chariots ambulants qui proposent des *baozi* (包子) ou des *jianbingguozi* (煎饼果子) avant l'aube, aux vendeurs offrant tard dans la soirée des patates douces au four ou des fruits prédécoupés comme de l'ananas, de la pastèque, prêts à être dégustés, en passant par les nombreux vendeurs de tofu puant, des œufs durs cuits dans du thé, des ananas grillés.
 
 [ Source ](https://fr.wikipedia.org/wiki/Cuisine_de_rue)

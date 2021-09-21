@@ -20,8 +20,8 @@ En **Chine**, la tradition est importante et reste présente dans l'ensemble du 
 
 ## Autres liens utiles
 
-[ Home page ](https://github.com/auriannedmy/rt_test2021/wiki)
+[ Home page ](https://auriannedmy/rt_test2021/wiki)
 
-[ DIY ](https://github.com/auriannedmy/rt_test2021/wiki/DIY---Recettes-faciles-à-faire)
+[ DIY ](https://auriannedmy/rt_test2021/wiki/DIY---Recettes-faciles-à-faire)
 
-[ Alternatives végétariennes et végétaliennes ](https://github.com/auriannedmy/rt_test2021/wiki/Alternatives-végétariennes-végétaliennes)
+[ Alternatives végétariennes et végétaliennes ](https://auriannedmy/rt_test2021/wiki/Alternatives-végétariennes-végétaliennes)

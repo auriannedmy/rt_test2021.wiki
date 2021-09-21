@@ -1,3 +1,3 @@
 # La Street Food 
 
-Page 1
+La [ cuisine de rue ](https://fr.wikipedia.org/wiki/Cuisine_de_rue) (parfois désignée par le terme anglais de « street food ») est la mise en vente de plats, aliments et boissons dans la rue ou tout espace public par des marchands ambulants ou au moyen d'aménagements extérieurs de commerces d'alimentation. Dans le même secteur, la cuisine de rue est moins chère que l'offre des restaurants voisins.

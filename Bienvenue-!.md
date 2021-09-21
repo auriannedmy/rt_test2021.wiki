@@ -1,1 +1,1 @@
-Welcome to the rt_test2021 wiki!
+Bienvenue aux fans de cuisine :)

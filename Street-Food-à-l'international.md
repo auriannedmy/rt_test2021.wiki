@@ -19,4 +19,7 @@ En **Chine**, la tradition est importante et reste présente dans l'ensemble du 
 [ Source ](https://commons.wikimedia.org/wiki/File:Nangua_Baozi_(chinese_dumplings).jpg)
 
 [ Home page ](https://github.com/auriannedmy/rt_test2021/wiki)
+
 [ DIY ](https://github.com/auriannedmy/rt_test2021/wiki/DIY---Recettes-faciles-à-faire)
+
+[ Alternatives végétariennes et végétaliennes ](https://github.com/auriannedmy/rt_test2021/wiki/Alternatives-végétariennes-végétaliennes)

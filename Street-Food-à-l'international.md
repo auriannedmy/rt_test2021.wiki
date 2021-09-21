@@ -13,3 +13,5 @@ En **Belgique** comme dans le nord de la France, les baraques à frites ont tend
 En **Chine**, la tradition est importante et reste présente dans l'ensemble du pays, où elle est appelée *jiētóu xiǎochī* (街头小吃), littéralement, « collation du coin de la rue ». Des chariots ambulants qui proposent des *baozi* (包子) ou des *jianbingguozi* (煎饼果子) avant l'aube, aux vendeurs offrant tard dans la soirée des patates douces au four ou des fruits prédécoupés comme de l'ananas, de la pastèque, prêts à être dégustés, en passant par les nombreux vendeurs de tofu puant, des œufs durs cuits dans du thé, des ananas grillés.
 
 [ Source ](https://fr.wikipedia.org/wiki/Cuisine_de_rue)
+
+https://www.google.com/url?sa=i&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABaozi_Chengdu.JPG&psig=AOvVaw2yFDF6Y8ePtlwRtueiAHFG&ust=1632313465297000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKCRpdWHkPMCFQAAAAAdAAAAABAD 

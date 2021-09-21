@@ -16,4 +16,4 @@ En **Chine**, la tradition est importante et reste présente dans l'ensemble du 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c5/Nangua_Baozi_%28chinese_dumplings%29.jpg)
 
-[ Source ] (https://commons.wikimedia.org/wiki/File:Nangua_Baozi_(chinese_dumplings).jpg)
+[ Source ](https://commons.wikimedia.org/wiki/File:Nangua_Baozi_(chinese_dumplings).jpg)

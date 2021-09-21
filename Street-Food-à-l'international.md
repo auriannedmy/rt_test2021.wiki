@@ -14,4 +14,4 @@ En **Chine**, la tradition est importante et reste présente dans l'ensemble du 
 
 [ Source ](https://fr.wikipedia.org/wiki/Cuisine_de_rue)
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABaozi_Chengdu.JPG&psig=AOvVaw2yFDF6Y8ePtlwRtueiAHFG&ust=1632313465297000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKCRpdWHkPMCFQAAAAAdAAAAABAD 
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3ABaozi_Chengdu.JPG&psig=AOvVaw2yFDF6Y8ePtlwRtueiAHFG&ust=1632313465297000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKCRpdWHkPMCFQAAAAAdAAAAABAD)

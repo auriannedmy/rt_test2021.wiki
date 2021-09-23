@@ -58,7 +58,9 @@ Le sucre passera de la couleur du beurre de cacahuète à un brun foncé, rouge 
 
 Ne remuez pas. Laissez l’eau générée par l’ajout du poulet en dessécher et donnez au poulet la chance de caraméliser.Tournez le poulet et laissez reposer à nouveau pour que l’autre côté caramélise.Repeat ce processus en le retournant de temps en temps pour qu’il brunisse tous les côtés.Si la sauce à ce stade a l'air un peu gluante, vous êtes sur la bonne voie.Vous devrez peut-être ajouter quelques cuillères à soupe d'eau au cours de ce processus si vous semblez que la sauce sèche trop rapidement, mais continuez ainsi. phase épaissie jusqu'à ce que le poulet soit brun. Si votre sauce est trop fine et trop liquide, le poulet ne caramélisera pas.
 
-CONSEIL: Il faut un certain temps avant que le sucre atteigne la couleur foncée que vous recherchez. Ne vous éloignez pas en brunissant le sucre. Une fois que vous êtes brun, vous seriez surpris de la rapidité avec laquelle il passe au noir, vous laissant avec un désordre carbonisé amer qui sèche durement et ruine ton pot et ta cuillère: =) Non, cela ne m'est jamais arrivé avant LOL.
+==============================
+
+CONSEIL: Il faut un certain temps avant que le sucre atteigne la couleur foncée que vous recherchez. Ne vous éloignez pas en brunissant le sucre. Une fois que vous êtes brun, vous seriez surpris de la rapidité avec laquelle il passe au noir, vous laissant avec un désordre carbonisé amer qui sèche durement et ruine ton pot et ta cuillère: =) ~~Non, cela ne m'est jamais arrivé avant~~.
 
 Ne vous précipitez pas à cette étape. Laissez sécher, en tournant le poulet de temps en temps pour qu'il brunisse de tous les côtés. Si de l'eau est ajoutée trop tôt, la couleur brune disparaîtra tout à fait. Le poulet sera trop pâle.
 

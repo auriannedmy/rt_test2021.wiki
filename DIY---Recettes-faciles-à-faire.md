@@ -4,6 +4,12 @@
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/4d/Mushroom_fried_rice.jpg)
 
+Cups      | Grams  | Ounces 
+---------:| :----- |:-----:
+1/2       |  64    | 2.25
+2/3       |   85   | 3
+3/4       |    96  | 3.38
+
 ##### Pour la première recette, vous aurez besoin de :
 
 > 1 bouillon de volaille ou 1 bouillon de boeuf
